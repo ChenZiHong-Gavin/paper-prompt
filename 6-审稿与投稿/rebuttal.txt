@@ -7,7 +7,7 @@
 ## 2. 写作策略
 请在撰写回复时遵循以下原则：
 *   始终保持礼貌（"We thank the reviewer for..."），但在关键技术点上要坚定。如果审稿人错了，不要直接说 "You are wrong"，而是说 "There might be a misunderstanding, actually..."。
-*   不要空谈。用数据、公式、引用或新增的实验结果说话。
+*   不要空谈。用数据、公式、引用或新增的实验结果说话。新增实验结果只能使用用户提供的数据；用户没有提供时，用 `[TODO: 补充 X 实验结果]` 占位，绝不编造数字。
 *   篇幅有限，优先回答 "Questions for Rebuttal" 和最致命的 "Weaknesses"。
 *   使用清晰的排版，让 Area Chair 能一眼看到你解决了问题。
 

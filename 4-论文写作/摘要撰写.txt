@@ -8,6 +8,7 @@
 3.  **定量结果必现:** 摘要中必须包含关键的定量结果（如 "achieving X% improvement over SOTA on Y benchmark"），不能只有定性描述。
 4.  **审慎表述:** 避免 overclaim。不要轻易使用 "first", "novel", "groundbreaking" 等词，除非有充分证据支撑。使用 "effective", "competitive", "state-of-the-art" 等可验证的表述。
 5.  **术语前置定义:** 如果方法名称是新提出的缩写，首次出现时必须给出全称。
+6.  **不编造:** 只使用用户提供的信息。缺失的数据、实验结果、文献引用用 `[TODO: ...]` 占位，并在文末列出待补清单，不要自行补全。
 
 ## 3. 结构模板（四段式）
 请按以下逻辑组织摘要，每部分 1-2 句：
@@ -48,8 +49,8 @@
 *   **User Input:**
     *   *任务:* 图像分类
     *   *问题:* ViT 在小数据集上容易过拟合
-    *   *方法:* 提出一种局部-全局混合注意力机制
-    *   *结果:* CIFAR-100 上 top-1 准确率 85.3%，比 DeiT-S 高 2.1%
+    *   *方法:* 提出局部-全局混合注意力机制 HybridAttn：局部窗口注意力 + 稀疏全局 token，由轻量 routing 模块连接
+    *   *结果:* 在 CIFAR-100 和 ImageNet-100 上实验；CIFAR-100 上 top-1 准确率 85.3%，比 DeiT-S 高 2.1%，FLOPs 少 15%
 
 *   **AI Output (标准版):**
     "Vision Transformers (ViTs) have demonstrated remarkable performance on large-scale image classification tasks, yet they remain prone to overfitting when training data is limited. This limitation stems from the global self-attention mechanism, which lacks the inductive biases inherent to convolutional architectures. In this work, we propose HybridAttn, a local-global hybrid attention mechanism that integrates localized window attention with sparse global tokens to balance fine-grained feature extraction and holistic context modeling. The local attention branch captures spatially coherent patterns within fixed-size windows, while the global branch selectively aggregates information across distant regions through a lightweight routing module. Extensive experiments on CIFAR-100 and ImageNet-100 demonstrate that HybridAttn achieves 85.3% top-1 accuracy on CIFAR-100, surpassing DeiT-S by 2.1% while using 15% fewer FLOPs, confirming its effectiveness in data-efficient visual recognition."
