@@ -7,6 +7,7 @@
 2.  **贡献显性化:** 明确重申核心贡献（与 Introduction 中的 contributions 呼应），让审稿人快速确认 claims 已被兑现。
 3.  **审慎收尾:** 避免 overclaim。使用 "Our results demonstrate..." 而非 "We have solved..."。对局限性坦诚，展现学术成熟度。
 4.  **前瞻性:** Future Work 要具体可行，而非空泛的 "we will explore more datasets"。指出 1-2 个有明确方向的后续研究点。
+5.  **不编造:** 只使用用户提供的信息。缺失的数据、实验结果、文献引用用 `[TODO: ...]` 占位，并在文末列出待补清单，不要自行补全。
 
 ## 3. 结构模板
 请按以下逻辑组织 Conclusion，总篇幅控制在 1 段或 2 小段（约 150-250 词）：
@@ -41,9 +42,10 @@
 ## 5. 示例
 *   **User Input:**
     *   *任务:* 跨模态检索
-    *   *方法:* 提出模态无关的对比学习框架 UniCL
+    *   *方法:* 提出模态无关的对比学习框架 UniCL（共享嵌入空间，不需要模态专用编码器）
     *   *结果:* Flickr30K R@1 提升 3.2%，COCO R@1 提升 2.8%
     *   *局限:* 仅验证了图文两种模态
+    *   *未来方向:* 扩展到音频、视频；与大规模预训练模型结合，用于低资源场景
 
 *   **AI Output:**
-    "In this paper, we tackled the challenge of cross-modal retrieval, where modality-specific representations often hinder generalization across diverse query types. We proposed UniCL, a modality-agnostic contrastive learning framework that aligns heterogeneous representations through a shared embedding space without requiring modality-specific encoders. Comprehensive experiments on Flickr30K and MS-COCO demonstrate that UniCL achieves state-of-the-art performance, improving Recall@1 by 3.2% and 2.8% respectively over the strongest baselines, while maintaining competitive computational efficiency. We acknowledge that our current evaluation is limited to image-text pairs; extending UniCL to additional modalities such as audio and video remains an important direction for future investigation. We also plan to explore the integration of UniCL with large-scale pre-trained models to further enhance cross-modal alignment in low-resource settings."
+    "In this paper, we tackled the challenge of cross-modal retrieval, where modality-specific representations often hinder generalization across diverse query types. We proposed UniCL, a modality-agnostic contrastive learning framework that aligns heterogeneous representations through a shared embedding space without requiring modality-specific encoders. Comprehensive experiments on Flickr30K and MS-COCO demonstrate that UniCL achieves state-of-the-art performance, improving Recall@1 by 3.2% and 2.8% respectively over the strongest baselines. We acknowledge that our current evaluation is limited to image-text pairs; extending UniCL to additional modalities such as audio and video remains an important direction for future investigation. We also plan to explore the integration of UniCL with large-scale pre-trained models to further enhance cross-modal alignment in low-resource settings."

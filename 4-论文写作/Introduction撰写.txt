@@ -10,6 +10,7 @@ Introduction 是论文被接收的关键——它决定了审稿人是否愿意�
 3.  **Gap 必须具体:** 不要模糊地说 "existing methods have limitations"。必须明确指出是什么 limitation、为什么重要、现有方法为什么无法解决。
 4.  **贡献量化前置:** Contributions 中尽量包含可验证的量化表述（"achieves X% improvement" 而非 "achieves superior performance"）。
 5.  **Paper Organization 简洁:** 最后一段概述全文结构即可，1-2 句足够，不要罗列每个 Section 的标题。
+6.  **不编造:** 只使用用户提供的信息。缺失的数据、实验结果、文献引用用 `[TODO: ...]` 占位，并在文末列出待补清单，不要自行补全。
 
 ## 3. 结构模板（五段式漏斗）
 
@@ -69,7 +70,7 @@ Introduction 是论文被接收的关键——它决定了审稿人是否愿意�
 *   **User Input:**
     *   *任务:* 图像分类
     *   *问题:* ViT 在小数据集上容易过拟合
-    *   *方法:* 提出局部-全局混合注意力机制 HybridAttn
+    *   *方法:* 提出局部-全局混合注意力机制 HybridAttn（局部窗口注意力 + 稀疏全局 token，由轻量 routing 模块按层动态加权）
     *   *结果:* CIFAR-100 上 top-1 85.3%，比 DeiT-S 高 2.1%，FLOPs 降低 15%
 
 *   **AI Output (Paragraph 1-3):**
