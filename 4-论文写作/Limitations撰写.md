@@ -59,7 +59,7 @@
 
 ### 3.2 Broader Impact（0.3-0.5 页，1-2 段）
 
-部分会议和期刊要求或鼓励 Broader Impact / Ethics 声明（NeurIPS 目前在 Paper Checklist 中询问社会影响，不强制独立成节；ICML 自 2024 年起要求文末附 Impact Statement；以当年 Call for Papers 为准）。结构如下：
+部分会议和期刊要求或鼓励 Broader Impact / Ethics 声明（NeurIPS 目前在 Paper Checklist 中询问社会影响，不强制独立成节；ICML 主会要求文末附 Impact Statement，放在 References 之前，不计入页数；以上按 2026 年的官方说明核对，以当年 Call for Papers 为准）。结构如下：
 
 1.  **正面影响 (Positive Impact):** 你的工作可能对领域和社会产生哪些积极影响？
 2.  **潜在风险 (Potential Risks):** 你的工作可能被误用或产生非预期后果吗？
@@ -78,13 +78,13 @@
 | 会议 | Limitations 位置 |
 |------|------------------|
 | **NeurIPS** | Paper Checklist 要求讨论 limitations，鼓励独立 Limitations 节（通常放在 Conclusion 之前或 Discussion 中） |
-| **ICML** | 通常放在 Conclusion 或 Discussion 中，不强制独立节 |
+| **ICML** | 官方说明未提及 Limitations 节；通常放在 Conclusion 或 Discussion 中 |
 | **CVPR / ICCV** | 通常放在 Conclusion 末尾 1-2 句，不要求独立节 |
 | **ACL / EMNLP** | 强制要求独立 Limitations 节（ARR 规定，缺失会被 desk reject），放在 Conclusion 之后，不计入正文页数 |
 | **ICLR** | 建议放在 Conclusion 前，独立或与 Discussion 合并 |
 | **期刊 (TPAMI, JMLR)** | 放在 Discussion 中，允许较长篇幅 |
 
-## 5. 常见错误自查
+## 5. 常见问题自查
 - [ ] 是否避免了自相矛盾？（如 Introduction 声称 "通用方法"，Limitations 写 "仅适用于某场景"）
 - [ ] 是否避免了过于空泛的 limitation？（如 "our method is not perfect"）
 - [ ] Limitations 的数量是否合理？（通常 3-5 个，太少显得不真诚，太多显得工作不成熟）
